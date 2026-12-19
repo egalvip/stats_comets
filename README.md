@@ -1,6 +1,6 @@
 # Comet assay analysis
 
-Code and data for the comet assay analyses reported in *[manuscript reference]*.
+Code and data for the comet assay analyses reported in (Iglesias et al, 2027).
 
 Each analysis compares genotypes within one haematopoietic population, using
 % Tail DNA measured in individual nuclei. The statistical model and the
@@ -57,7 +57,7 @@ P values), `group_estimates.csv` (model-estimated % Tail DNA per group),
 `diagnostics.png` (simulated residuals). `comet_superplot.R` writes
 `superplot_all_groups.png` and, for 2 × 2 designs, `superplot_treated.png`.
 
-Both scripts adapt to the design of the input file: treatment is included only
+Both scripts adapt to the design of the input file. Treatment is included only
 where both levels are present, and the degrees of freedom are derived from the
 number of mice, groups and experiments in that file.
 
@@ -98,8 +98,10 @@ descriptively. Analyses were performed in R (version 4.5.0) with `glmmTMB`
 
 ## Citation
 
-*[citation for the manuscript]*
+This repository accompanies a manuscript in preparation (Iglesias et al, 2027).
 
 ## License
 
-*[license for code and data]*
+Code (`comet_glmm.R`, `comet_superplot.R`) is released under the MIT License
+(see `LICENSE`). The data files in `data/` are released under CC BY 4.0
+(see `LICENSE-DATA`).
